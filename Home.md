@@ -1,0 +1,22 @@
+<h1 align="center"> Welcome to the R-TYPE wiki! </h1>
+
+
+<p align="center">
+<img src="https://github.com/R-TYPE-Polo/R-TYPE/blob/main/Docs/assets/R-type_logo.webp" alt="R-TYPE LOGO" width="50%">
+</p>
+
+1. <a href="#what">What is R-TYPE?</a>
+
+<a name="what" />
+
+## What is R-TYPE?
+
+The goal of this project is to implement a multithreaded server and a graphical client for a well-known legacy video game
+called R-Type, using a game engine our own design.
+
+#### History of R-TYPE
+
+R-Type is a horizontal shooter Arcade game produced by Irem in 1987. The player controls a space fighter named "R-9 Arrowhead" to defend humanity against a mysterious but powerful alien lifeform known as "Bydo", which was later discovered to be not entirely alien in origin. R-Type is recognized as one of the classics of the shooter genre from the 1980s arcade.
+
+![R-TYPE Gameplay](https://github.com/R-TYPE-Polo/R-TYPE/blob/main/Docs/assets/ARC_R-Type.png)
+
