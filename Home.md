@@ -20,3 +20,9 @@ R-Type is a horizontal shooter Arcade game produced by Irem in 1987. The player 
 
 ![R-TYPE Gameplay](https://github.com/R-TYPE-Polo/R-TYPE/blob/main/Docs/assets/ARC_R-Type.png)
 
+#### SAMURAI
+
+![R-TYPE Gameplay](https://github.com/R-TYPE-Polo/R-TYPE/blob/main/Docs/assets/Samurai_logo.webp)
+
+Our Samurai is inspired of the famous game in Night City. CYBERPUNK 2077. 🌃
+We are in 2022 in the dark, rainy streets of Night City, the cyberpunk megacity of the future, the rebel group known as the `Samurai` hatched a daring plan. Their objective: to steal a flying cab and use it as a point of attack against a convoy from Arasaka, the powerful megacorporation that exercised control over the city.
