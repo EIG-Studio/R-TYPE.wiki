@@ -20,7 +20,7 @@ R-Type is a horizontal shooter Arcade game produced by Irem in 1987. The player 
 
 ![R-TYPE Gameplay](https://github.com/R-TYPE-Polo/R-TYPE/blob/main/Docs/assets/ARC_R-Type.png)
 
-#### SAMURAI
+## SAMURAI
 
 ![samurai](https://github.com/R-TYPE-Polo/R-TYPE/blob/main/Docs/assets/Samurai_logo.webp)
 
@@ -28,7 +28,18 @@ Our Samurai is inspired of the famous game in Night City. CYBERPUNK 2077. 🌃
 
 We are in 2022 in the dark, rainy streets of Night City, the cyberpunk megacity of the future, the rebel group known as the `Samurai` hatched a daring plan. Their objective: to steal a flying cab and use it as a point of attack against a convoy from Arasaka, the powerful megacorporation that exercised control over the city.
 
-#### Presentation of our Project
+## Presentation of our Project
 
 the project is developped on a architecture ECS. In this presentation, we will explore the key components of our system, i.e. the client, the server and the game engine, using diagrams.
 
+#### Client:
+
+The client plays a central role in player interaction, using the Simple and Fast Multimedia Library (SFML) for graphics rendering and event management.
+
+Functionality:
+
+The client, using SFML, manages the reception of player inputs, displays them graphically, and communicates with the server to maintain synchronization of the virtual world. SFML is used to create an immersive user interface and smoothly manage graphics rendering.
+
+Client-side ECS components:
+
+Client-side ECS includes SFML-specific components such as SFMLRenderer, InputHandler, and Transform. These components are responsible for managing the graphical display and manipulation of player inputs, ensuring seamless integration with SFML.
