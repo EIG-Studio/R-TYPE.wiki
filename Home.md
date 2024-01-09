@@ -64,5 +64,6 @@ Server-side ECS uses components such as:
 * **Velocity**
 * **HealthPoint**
 * **Position**
+
 help with specific entity management systems on the server. These components enable efficient transmission of position and status data between server and clients.
 
