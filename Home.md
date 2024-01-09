@@ -67,3 +67,4 @@ Server-side ECS uses components such as:
 
 help with specific entity management systems on the server. These components enable efficient transmission of position and status data between server and clients.
 
+![server](https://github.com/R-TYPE-Polo/R-TYPE/blob/main/Docs/assets/server.png)
