@@ -44,4 +44,7 @@ Client-side ECS components:
 
 Client-side ECS includes SFML-specific components such as SFMLRenderer, InputHandler, and Transform. These components are responsible for managing the graphical display and manipulation of player inputs, ensuring seamless integration with SFML.
 
-![client](https://github.com/R-TYPE-Polo/R-TYPE/blob/main/Docs/assets/Samurai_logo.webp)
+![client](https://github.com/R-TYPE-Polo/R-TYPE/blob/main/Docs/assets/client.png)
+
+
+#### Server:
