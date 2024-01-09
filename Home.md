@@ -46,5 +46,18 @@ Client-side ECS includes SFML-specific components such as SFMLRenderer, InputHan
 
 ![client](https://github.com/R-TYPE-Polo/R-TYPE/blob/main/Docs/assets/client.png)
 
-
 #### Server:
+
+The server maintains authority over the game, using ECS to manage entities and components, while communicating with clients to ensure a consistent multiplayer experience.
+
+Functionality:
+
+The server, using ECS-based game logic, processes client structures, calculates map updates, and synchronizes this information with various clients. It also ensures game security and fairness.
+
+Server-side ECS components :
+
+Server-side ECS uses components such as:
+* **Gravity**
+* **HitBox**
+Damage, Speed, Velocity, HealthPoint, Position and specific entity management systems on the server. These components enable efficient transmission of position and status data between server and clients.
+
